@@ -1,6 +1,7 @@
 import datetime as dt
 import json
 import os
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -59,6 +60,16 @@ def main():
     day = dt.datetime.now(KST).date().isoformat()
     if not exchange_calendars.get_calendar("XKRX").is_session(day):
         print(f"{day}: KRX closed; no report")
+        return
+    start = dt.datetime.fromisoformat(day).replace(tzinfo=KST).astimezone(dt.timezone.utc)
+    query = urllib.parse.urlencode({"status": "success", "created": f">={start.isoformat()}", "per_page": 100})
+    url = (f"{os.environ['GITHUB_API_URL']}/repos/{os.environ['GITHUB_REPOSITORY']}"
+           f"/actions/workflows/daily-candidate-report.yml/runs?{query}")
+    request = urllib.request.Request(url, headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}"})
+    with urllib.request.urlopen(request, timeout=20) as response:
+        runs = json.load(response)["workflow_runs"]
+    if any(str(run["id"]) != os.environ["GITHUB_RUN_ID"] for run in runs):
+        print(f"{day}: successful report already recorded; skipping")
         return
     message = report(day, read("candidate-monitor"), read("ah-monitor"), read("first-rise-monitor"))
     print(message)
