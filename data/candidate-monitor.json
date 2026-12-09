@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T19:04:06+09:00",
+  "generatedAt": "2026-12-10T06:09:40+09:00",
   "asOf": "2026-12-09",
   "source": "네이버 증권 일봉 및 분봉",
   "strategy": {
@@ -866,12 +866,12 @@
             "o": 1485,
             "h": 1790,
             "l": 1470,
-            "c": 1609,
-            "v": 8372402,
-            "m5": 1457.2,
-            "m10": 1370.6,
-            "m20": 1329.35,
-            "m60": 1416.8
+            "c": 1586,
+            "v": 8451912,
+            "m5": 1452.6,
+            "m10": 1368.3,
+            "m20": 1328.2,
+            "m60": 1416.42
           }
         ]
       },
@@ -1618,9 +1618,9 @@
         "quotePreviousClose": 1496,
         "quoteChangePct": 9.96,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "insufficient"
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 91,
@@ -2606,10 +2606,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 140,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210060900",
+          "marketStatus": "CLOSE",
+          "barCount": 141,
           "history": [
             {
               "t": "2026-12-01T09:00+09:00",
@@ -3726,10 +3726,18 @@
             {
               "t": "2026-12-09T19:00+09:00",
               "o": 1606.0,
-              "h": 1610.0,
-              "l": 1605.0,
-              "c": 1609.0,
-              "v": 688.0
+              "h": 1617.0,
+              "l": 1600.0,
+              "c": 1612.0,
+              "v": 24474.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 1612.0,
+              "h": 1613.0,
+              "l": 1568.0,
+              "c": 1586.0,
+              "v": 55368.0
             }
           ],
           "series": [
@@ -7212,17 +7220,42 @@
             {
               "t": "2026-12-09T19:00+09:00",
               "o": 1606.0,
-              "h": 1610.0,
-              "l": 1605.0,
-              "c": 1609.0,
-              "v": 688.0,
-              "m3": 1611.67,
-              "m10": 1624.3,
-              "m20": 1626.05,
-              "m40": 1556.03,
-              "m60": 1537.27,
-              "m120": 1428.1,
-              "complete": false,
+              "h": 1617.0,
+              "l": 1600.0,
+              "c": 1612.0,
+              "v": 24474.0,
+              "m3": 1612.67,
+              "m10": 1624.6,
+              "m20": 1626.2,
+              "m40": 1556.1,
+              "m60": 1537.32,
+              "m120": 1428.12,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T16:00+09:00",
+              "recoveryFailed": true,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 1612.0,
+              "h": 1613.0,
+              "l": 1568.0,
+              "c": 1586.0,
+              "v": 55368.0,
+              "m3": 1601.33,
+              "m10": 1618.4,
+              "m20": 1628.35,
+              "m40": 1558.88,
+              "m60": 1540.05,
+              "m120": 1430.54,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -7251,7 +7284,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -9253,8 +9286,8 @@
               "o": 1485.0,
               "h": 1790.0,
               "l": 1470.0,
-              "c": 1609.0,
-              "v": 8372758.0
+              "c": 1586.0,
+              "v": 8451912.0
             }
           ],
           "series": [
@@ -10030,13 +10063,13 @@
               "o": 1485.0,
               "h": 1790.0,
               "l": 1470.0,
-              "c": 1609.0,
-              "v": 8372758.0,
-              "m5": 1457.2,
-              "m10": 1370.6,
-              "m20": 1329.35,
-              "m60": 1416.8,
-              "m120": 1449.69
+              "c": 1586.0,
+              "v": 8451912.0,
+              "m5": 1452.6,
+              "m10": 1368.3,
+              "m20": 1328.2,
+              "m60": 1416.42,
+              "m120": 1449.5
             }
           ],
           "referenceRebounds": []
@@ -10044,11 +10077,11 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 1609.0,
+          "price": 1586.0,
           "previousClose": 1485.0,
-          "change": 8.35,
-          "time": "2026-12-09T19:04:26+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": 6.8,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "paperStrategy": {
@@ -10848,12 +10881,12 @@
             "o": 5000,
             "h": 5410,
             "l": 4850,
-            "c": 5060,
-            "v": 364301,
-            "m5": 4681.0,
-            "m10": 4362.5,
-            "m20": 4206.0,
-            "m60": 4285.83
+            "c": 5050,
+            "v": 369137,
+            "m5": 4679.0,
+            "m10": 4361.5,
+            "m20": 4205.5,
+            "m60": 4285.67
           }
         ]
       },
@@ -11568,9 +11601,9 @@
         "quotePreviousClose": 4910,
         "quoteChangePct": 4.48,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "insufficient"
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 87,
@@ -12556,10 +12589,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 141,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210060900",
+          "marketStatus": "CLOSE",
+          "barCount": 142,
           "history": [
             {
               "t": "2026-12-01T09:00+09:00",
@@ -13684,10 +13717,18 @@
             {
               "t": "2026-12-09T19:00+09:00",
               "o": 5070.0,
-              "h": 5080.0,
-              "l": 5060.0,
-              "c": 5060.0,
-              "v": 51.0
+              "h": 5130.0,
+              "l": 5010.0,
+              "c": 5090.0,
+              "v": 2704.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 5070.0,
+              "h": 5070.0,
+              "l": 4995.0,
+              "c": 5050.0,
+              "v": 2178.0
             }
           ],
           "series": [
@@ -17194,17 +17235,42 @@
             {
               "t": "2026-12-09T19:00+09:00",
               "o": 5070.0,
-              "h": 5080.0,
-              "l": 5060.0,
-              "c": 5060.0,
-              "v": 51.0,
+              "h": 5130.0,
+              "l": 5010.0,
+              "c": 5090.0,
+              "v": 2704.0,
+              "m3": 5080.0,
+              "m10": 5100.0,
+              "m20": 5115.0,
+              "m40": 4987.25,
+              "m60": 4936.42,
+              "m120": 4541.0,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T15:00+09:00",
+              "recoveryFailed": true,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 5070.0,
+              "h": 5070.0,
+              "l": 4995.0,
+              "c": 5050.0,
+              "v": 2178.0,
               "m3": 5070.0,
-              "m10": 5097.0,
-              "m20": 5113.5,
-              "m40": 4986.5,
-              "m60": 4935.92,
-              "m120": 4540.75,
-              "complete": false,
+              "m10": 5095.0,
+              "m20": 5120.5,
+              "m40": 4998.5,
+              "m60": 4943.83,
+              "m120": 4548.62,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -17226,7 +17292,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -19228,8 +19294,8 @@
               "o": 5000.0,
               "h": 5410.0,
               "l": 4850.0,
-              "c": 5060.0,
-              "v": 364306.0
+              "c": 5050.0,
+              "v": 369137.0
             }
           ],
           "series": [
@@ -20005,13 +20071,13 @@
               "o": 5000.0,
               "h": 5410.0,
               "l": 4850.0,
-              "c": 5060.0,
-              "v": 364306.0,
-              "m5": 4681.0,
-              "m10": 4362.5,
-              "m20": 4206.0,
-              "m60": 4285.83,
-              "m120": 4083.54
+              "c": 5050.0,
+              "v": 369137.0,
+              "m5": 4679.0,
+              "m10": 4361.5,
+              "m20": 4205.5,
+              "m60": 4285.67,
+              "m120": 4083.46
             }
           ],
           "referenceRebounds": []
@@ -20019,15 +20085,15 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 5060.0,
+          "price": 5050.0,
           "previousClose": 4995.0,
-          "change": 1.3,
-          "time": "2026-12-09T19:04:29+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": 1.1,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "paperStrategy": {
-        "group": "unclassified",
+        "group": "reference",
         "excludedReason": null,
         "events": [],
         "historicalPatterns": [],
@@ -20823,12 +20889,12 @@
             "o": 12800,
             "h": 14430,
             "l": 12800,
-            "c": 13960,
-            "v": 191526,
-            "m5": 12580.0,
-            "m10": 12367.0,
-            "m20": 12752.5,
-            "m60": 12762.33
+            "c": 14000,
+            "v": 193574,
+            "m5": 12588.0,
+            "m10": 12371.0,
+            "m20": 12754.5,
+            "m60": 12763.0
           }
         ]
       },
@@ -21575,9 +21641,9 @@
         "quotePreviousClose": 12310,
         "quoteChangePct": 13.73,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "insufficient"
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 91,
@@ -22563,10 +22629,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 129,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210060900",
+          "marketStatus": "CLOSE",
+          "barCount": 130,
           "history": [
             {
               "t": "2026-12-01T09:00+09:00",
@@ -23596,9 +23662,17 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 13950.0,
               "h": 13960.0,
-              "l": 13950.0,
-              "c": 13950.0,
-              "v": 17.0
+              "l": 13880.0,
+              "c": 13880.0,
+              "v": 546.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 13870.0,
+              "h": 14000.0,
+              "l": 13840.0,
+              "c": 14000.0,
+              "v": 1512.0
             }
           ],
           "series": [
@@ -26806,16 +26880,41 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 13950.0,
               "h": 13960.0,
-              "l": 13950.0,
-              "c": 13950.0,
-              "v": 17.0,
-              "m3": 13956.67,
-              "m10": 13947.0,
-              "m20": 13785.5,
-              "m40": 13061.5,
-              "m60": 12823.83,
-              "m120": 12416.83,
-              "complete": false,
+              "l": 13880.0,
+              "c": 13880.0,
+              "v": 546.0,
+              "m3": 13933.33,
+              "m10": 13940.0,
+              "m20": 13782.0,
+              "m40": 13059.75,
+              "m60": 12822.67,
+              "m120": 12416.25,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-08T19:30+09:00",
+              "recoveryFailed": true,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 13870.0,
+              "h": 14000.0,
+              "l": 13840.0,
+              "c": 14000.0,
+              "v": 1512.0,
+              "m3": 13946.67,
+              "m10": 13966.0,
+              "m20": 13795.0,
+              "m40": 13104.0,
+              "m60": 12845.5,
+              "m120": 12429.0,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -26837,7 +26936,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -28839,8 +28938,8 @@
               "o": 12800.0,
               "h": 14430.0,
               "l": 12800.0,
-              "c": 13950.0,
-              "v": 191533.0
+              "c": 14000.0,
+              "v": 193574.0
             }
           ],
           "series": [
@@ -29616,13 +29715,13 @@
               "o": 12800.0,
               "h": 14430.0,
               "l": 12800.0,
-              "c": 13950.0,
-              "v": 191533.0,
-              "m5": 12578.0,
-              "m10": 12366.0,
-              "m20": 12752.0,
-              "m60": 12762.17,
-              "m120": 12756.5
+              "c": 14000.0,
+              "v": 193574.0,
+              "m5": 12588.0,
+              "m10": 12371.0,
+              "m20": 12754.5,
+              "m60": 12763.0,
+              "m120": 12756.92
             }
           ],
           "referenceRebounds": []
@@ -29630,11 +29729,11 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 13950.0,
+          "price": 14000.0,
           "previousClose": 12560.0,
-          "change": 11.07,
-          "time": "2026-12-09T19:04:32+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": 11.46,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "paperStrategy": {
@@ -30559,10 +30658,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 158,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210060900",
+          "marketStatus": "CLOSE",
+          "barCount": 159,
           "history": [
             {
               "t": "2026-11-30T09:00+09:00",
@@ -31824,9 +31923,17 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 986.0,
               "h": 986.0,
-              "l": 986.0,
-              "c": 986.0,
-              "v": 17.0
+              "l": 966.0,
+              "c": 966.0,
+              "v": 555.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 965.0,
+              "h": 985.0,
+              "l": 954.0,
+              "c": 985.0,
+              "v": 317.0
             }
           ],
           "series": [
@@ -35759,18 +35866,43 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 986.0,
               "h": 986.0,
-              "l": 986.0,
-              "c": 986.0,
-              "v": 17.0,
-              "m3": 985.33,
-              "m10": 973.7,
-              "m20": 982.1,
-              "m40": 971.02,
-              "m60": 946.03,
-              "m120": 915.98,
-              "complete": false,
-              "phase": "fast",
-              "recoveryActive": true,
+              "l": 966.0,
+              "c": 966.0,
+              "v": 555.0,
+              "m3": 978.67,
+              "m10": 971.7,
+              "m20": 981.1,
+              "m40": 970.52,
+              "m60": 945.7,
+              "m120": 915.81,
+              "complete": true,
+              "phase": "confirmed",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-08T17:00+09:00",
+              "recoveryFailed": false,
+              "recoveryStrengthened": false,
+              "phaseTarget": 60,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 965.0,
+              "h": 985.0,
+              "l": 954.0,
+              "c": 985.0,
+              "v": 317.0,
+              "m3": 979.0,
+              "m10": 971.9,
+              "m20": 981.15,
+              "m40": 973.05,
+              "m60": 947.3,
+              "m120": 916.83,
+              "complete": true,
+              "phase": "confirmed",
+              "recoveryActive": false,
               "recoveryReached60": false,
               "recoveryMa10Breakout": false,
               "recoveryCycle": "2026-12-08T17:00+09:00",
@@ -35790,7 +35922,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -37792,8 +37924,8 @@
               "o": 950.0,
               "h": 1018.0,
               "l": 910.0,
-              "c": 986.0,
-              "v": 151327.0
+              "c": 985.0,
+              "v": 152182.0
             }
           ],
           "series": [
@@ -38569,13 +38701,13 @@
               "o": 950.0,
               "h": 1018.0,
               "l": 910.0,
-              "c": 986.0,
-              "v": 151327.0,
-              "m5": 938.8,
-              "m10": 896.4,
-              "m20": 906.3,
-              "m60": 908.42,
-              "m120": 889.63
+              "c": 985.0,
+              "v": 152182.0,
+              "m5": 938.6,
+              "m10": 896.3,
+              "m20": 906.25,
+              "m60": 908.4,
+              "m120": 889.62
             }
           ],
           "referenceRebounds": []
@@ -38583,11 +38715,11 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 986.0,
+          "price": 985.0,
           "previousClose": 1000.0,
-          "change": -1.4,
-          "time": "2026-12-09T19:04:35+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": -1.5,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "registrationDayBars": [
@@ -39464,12 +39596,12 @@
             "o": 950,
             "h": 1018,
             "l": 910,
-            "c": 986,
-            "v": 151327,
-            "m5": 938.8,
-            "m10": 896.4,
-            "m20": 906.3,
-            "m60": 908.42
+            "c": 985,
+            "v": 152182,
+            "m5": 938.6,
+            "m10": 896.3,
+            "m20": 906.25,
+            "m60": 908.4
           }
         ]
       },
@@ -39479,17 +39611,9 @@
         "quotePreviousClose": 983,
         "quoteChangePct": -2.95,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "ok",
-          "price": 952,
-          "previousClose": 983,
-          "openPrice": 950,
-          "changePct": -3.15,
-          "openChangePct": 0.21,
-          "referenceTime": "2026-12-09T15:00+09:00",
-          "surgeTime": null,
-          "pullbackTime": null
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 103,
@@ -40311,9 +40435,9 @@
         "peakPrice": 1018,
         "peakDate": "2026-12-09",
         "peakReturnPct": 3.35,
-        "finalPrice": 986,
+        "finalPrice": 985,
         "finalDate": "2026-12-09",
-        "finalReturnPct": 0.1,
+        "finalReturnPct": 0.0,
         "reached5Pct": false,
         "reached5PctDate": null,
         "reached5PctTradingDays": null,
@@ -41353,10 +41477,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 189,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
+          "barCount": 190,
           "history": [
             {
               "t": "2026-11-27T09:00+09:00",
@@ -42869,6 +42993,14 @@
               "l": 11040.0,
               "c": 11040.0,
               "v": 72.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 11050.0,
+              "h": 11100.0,
+              "l": 11050.0,
+              "c": 11100.0,
+              "v": 58.0
             }
           ],
           "series": [
@@ -47587,7 +47719,7 @@
               "m40": 11033.75,
               "m60": 10981.33,
               "m120": 10635.92,
-              "complete": false,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -47597,7 +47729,32 @@
               "recoveryStrengthened": false,
               "phaseTarget": 40,
               "referencePullback": false,
-              "referenceQualified": false
+              "referenceQualified": true
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 11050.0,
+              "h": 11100.0,
+              "l": 11050.0,
+              "c": 11100.0,
+              "v": 58.0,
+              "m3": 11063.33,
+              "m10": 11086.0,
+              "m20": 11068.5,
+              "m40": 11039.75,
+              "m60": 10986.33,
+              "m120": 10647.58,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T17:30+09:00",
+              "recoveryFailed": true,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": true
             }
           ],
           "referenceRebounds": [
@@ -47622,7 +47779,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -49624,8 +49781,8 @@
               "o": 11010.0,
               "h": 11190.0,
               "l": 10900.0,
-              "c": 11040.0,
-              "v": 45216.0
+              "c": 11100.0,
+              "v": 45274.0
             }
           ],
           "series": [
@@ -50401,13 +50558,13 @@
               "o": 11010.0,
               "h": 11190.0,
               "l": 10900.0,
-              "c": 11040.0,
-              "v": 45216.0,
-              "m5": 10752.0,
-              "m10": 10359.0,
-              "m20": 10008.5,
-              "m60": 9409.17,
-              "m120": 10023.0
+              "c": 11100.0,
+              "v": 45274.0,
+              "m5": 10764.0,
+              "m10": 10365.0,
+              "m20": 10011.5,
+              "m60": 9410.17,
+              "m120": 10023.5
             }
           ],
           "referenceRebounds": []
@@ -50415,11 +50572,11 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 11040.0,
+          "price": 11100.0,
           "previousClose": 11100.0,
-          "change": -0.54,
-          "time": "2026-12-09T19:04:37+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": 0.0,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "registrationDayBars": [
@@ -51296,12 +51453,12 @@
             "o": 11010,
             "h": 11190,
             "l": 10900,
-            "c": 11040,
-            "v": 45193,
-            "m5": 10752.0,
-            "m10": 10359.0,
-            "m20": 10008.5,
-            "m60": 9409.17
+            "c": 11100,
+            "v": 45274,
+            "m5": 10764.0,
+            "m10": 10365.0,
+            "m20": 10011.5,
+            "m60": 9410.17
           }
         ]
       },
@@ -51311,17 +51468,9 @@
         "quotePreviousClose": 11070,
         "quoteChangePct": 0.27,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "ok",
-          "price": 11080,
-          "previousClose": 11070,
-          "openPrice": 11010,
-          "changePct": 0.09,
-          "openChangePct": 0.64,
-          "referenceTime": "2026-12-09T15:00+09:00",
-          "surgeTime": null,
-          "pullbackTime": null
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 117,
@@ -52143,9 +52292,9 @@
         "peakPrice": 11190,
         "peakDate": "2026-12-09",
         "peakReturnPct": 3.61,
-        "finalPrice": 11040,
+        "finalPrice": 11100,
         "finalDate": "2026-12-09",
-        "finalReturnPct": 2.22,
+        "finalReturnPct": 2.78,
         "reached5Pct": false,
         "reached5PctDate": null,
         "reached5PctTradingDays": null,
@@ -53409,10 +53558,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 241,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
+          "barCount": 242,
           "history": [
             {
               "t": "2026-11-25T09:00+09:00",
@@ -55337,10 +55486,18 @@
             {
               "t": "2026-12-09T19:00+09:00",
               "o": 19800.0,
-              "h": 19840.0,
-              "l": 19800.0,
-              "c": 19820.0,
-              "v": 729.0
+              "h": 20100.0,
+              "l": 19760.0,
+              "c": 19790.0,
+              "v": 24128.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 19790.0,
+              "h": 19800.0,
+              "l": 19590.0,
+              "c": 19590.0,
+              "v": 27610.0
             }
           ],
           "series": [
@@ -61347,17 +61504,42 @@
             {
               "t": "2026-12-09T19:00+09:00",
               "o": 19800.0,
-              "h": 19840.0,
-              "l": 19800.0,
-              "c": 19820.0,
-              "v": 729.0,
-              "m3": 19810.0,
-              "m10": 19791.0,
-              "m20": 19810.0,
-              "m40": 19218.75,
-              "m60": 18843.83,
-              "m120": 18015.0,
-              "complete": false,
+              "h": 20100.0,
+              "l": 19760.0,
+              "c": 19790.0,
+              "v": 24128.0,
+              "m3": 19800.0,
+              "m10": 19788.0,
+              "m20": 19808.5,
+              "m40": 19218.0,
+              "m60": 18843.33,
+              "m120": 18014.75,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T12:00+09:00",
+              "recoveryFailed": true,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 19790.0,
+              "h": 19800.0,
+              "l": 19590.0,
+              "c": 19590.0,
+              "v": 27610.0,
+              "m3": 19723.33,
+              "m10": 19763.0,
+              "m20": 19788.0,
+              "m40": 19259.75,
+              "m60": 18873.5,
+              "m120": 18044.5,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -61379,7 +61561,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -63381,8 +63563,8 @@
               "o": 20000.0,
               "h": 21500.0,
               "l": 19500.0,
-              "c": 19820.0,
-              "v": 1743859.0
+              "c": 19590.0,
+              "v": 1794868.0
             }
           ],
           "series": [
@@ -64158,13 +64340,13 @@
               "o": 20000.0,
               "h": 21500.0,
               "l": 19500.0,
-              "c": 19820.0,
-              "v": 1743859.0,
-              "m5": 18712.0,
-              "m10": 16729.0,
-              "m20": 15107.5,
-              "m60": 15958.67,
-              "m120": 16797.75
+              "c": 19590.0,
+              "v": 1794868.0,
+              "m5": 18666.0,
+              "m10": 16706.0,
+              "m20": 15096.0,
+              "m60": 15954.83,
+              "m120": 16795.83
             }
           ],
           "referenceRebounds": []
@@ -64172,11 +64354,11 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 19800.0,
+          "price": 19590.0,
           "previousClose": 18970.0,
-          "change": 4.38,
-          "time": "2026-12-09T19:04:40+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": 3.27,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "registrationDayBars": [
@@ -65053,12 +65235,12 @@
             "o": 20000,
             "h": 21500,
             "l": 19500,
-            "c": 19840,
-            "v": 1743502,
-            "m5": 18716.0,
-            "m10": 16731.0,
-            "m20": 15108.5,
-            "m60": 15959.0
+            "c": 19590,
+            "v": 1794868,
+            "m5": 18666.0,
+            "m10": 16706.0,
+            "m20": 15096.0,
+            "m60": 15954.83
           }
         ]
       },
@@ -65068,17 +65250,9 @@
         "quotePreviousClose": 19200,
         "quoteChangePct": 2.86,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "ok",
-          "price": 19820,
-          "previousClose": 19200,
-          "openPrice": 20000,
-          "changePct": 3.23,
-          "openChangePct": -0.9,
-          "referenceTime": "2026-12-09T15:00+09:00",
-          "surgeTime": "2026-12-09T09:15+09:00",
-          "pullbackTime": null
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 143,
@@ -65900,9 +66074,9 @@
         "peakPrice": 21500,
         "peakDate": "2026-12-09",
         "peakReturnPct": 23.56,
-        "finalPrice": 19840,
+        "finalPrice": 19590,
         "finalDate": "2026-12-09",
-        "finalReturnPct": 14.02,
+        "finalReturnPct": 12.59,
         "reached5Pct": true,
         "reached5PctDate": "2026-12-04",
         "reached5PctTradingDays": 1,
@@ -67094,10 +67268,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 204,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
+          "barCount": 205,
           "history": [
             {
               "t": "2026-11-25T09:00+09:00",
@@ -68730,6 +68904,14 @@
               "l": 1210.0,
               "c": 1210.0,
               "v": 18.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 1214.0,
+              "h": 1214.0,
+              "l": 1214.0,
+              "c": 1214.0,
+              "v": 24.0
             }
           ],
           "series": [
@@ -73832,6 +74014,31 @@
               "phaseTarget": 40,
               "referencePullback": false,
               "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 1214.0,
+              "h": 1214.0,
+              "l": 1214.0,
+              "c": 1214.0,
+              "v": 24.0,
+              "m3": 1213.0,
+              "m10": 1215.1,
+              "m20": 1208.7,
+              "m40": 1199.05,
+              "m60": 1202.95,
+              "m120": 1219.02,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T17:00+09:00",
+              "recoveryFailed": true,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
             }
           ],
           "referenceRebounds": []
@@ -73843,7 +74050,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -75845,8 +76052,8 @@
               "o": 1200.0,
               "h": 1222.0,
               "l": 1171.0,
-              "c": 1210.0,
-              "v": 34139.0
+              "c": 1214.0,
+              "v": 34163.0
             }
           ],
           "series": [
@@ -76622,13 +76829,13 @@
               "o": 1200.0,
               "h": 1222.0,
               "l": 1171.0,
-              "c": 1210.0,
-              "v": 34139.0,
-              "m5": 1209.2,
-              "m10": 1210.9,
-              "m20": 1261.05,
-              "m60": 1457.25,
-              "m120": 1444.01
+              "c": 1214.0,
+              "v": 34163.0,
+              "m5": 1210.0,
+              "m10": 1211.3,
+              "m20": 1261.25,
+              "m60": 1457.32,
+              "m120": 1444.04
             }
           ],
           "referenceRebounds": []
@@ -76636,11 +76843,11 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 1210.0,
+          "price": 1214.0,
           "previousClose": 1200.0,
-          "change": 0.83,
-          "time": "2026-12-09T19:04:42+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": 1.17,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "registrationDayBars": [
@@ -77505,12 +77712,12 @@
             "o": 1200,
             "h": 1222,
             "l": 1171,
-            "c": 1210,
-            "v": 34139,
-            "m5": 1209.2,
-            "m10": 1210.9,
-            "m20": 1261.05,
-            "m60": 1457.25
+            "c": 1214,
+            "v": 34163,
+            "m5": 1210.0,
+            "m10": 1211.3,
+            "m20": 1261.25,
+            "m60": 1457.32
           }
         ]
       },
@@ -77520,9 +77727,9 @@
         "quotePreviousClose": 1204,
         "quoteChangePct": 1.0,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "insufficient"
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 134,
@@ -78284,9 +78491,9 @@
         "peakPrice": 1270,
         "peakDate": "2026-12-04",
         "peakReturnPct": 2.01,
-        "finalPrice": 1210,
+        "finalPrice": 1214,
         "finalDate": "2026-12-09",
-        "finalReturnPct": -2.81,
+        "finalReturnPct": -2.49,
         "reached5Pct": false,
         "reached5PctDate": null,
         "reached5PctTradingDays": null,
@@ -79535,10 +79742,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 241,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
+          "barCount": 242,
           "history": [
             {
               "t": "2026-11-25T09:00+09:00",
@@ -81464,9 +81671,17 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 29550.0,
               "h": 29550.0,
-              "l": 29550.0,
-              "c": 29550.0,
-              "v": 650.0
+              "l": 29450.0,
+              "c": 29500.0,
+              "v": 3097.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 29500.0,
+              "h": 29600.0,
+              "l": 29450.0,
+              "c": 29600.0,
+              "v": 3697.0
             }
           ],
           "series": [
@@ -87474,16 +87689,41 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 29550.0,
               "h": 29550.0,
-              "l": 29550.0,
-              "c": 29550.0,
-              "v": 650.0,
-              "m3": 29533.33,
+              "l": 29450.0,
+              "c": 29500.0,
+              "v": 3097.0,
+              "m3": 29516.67,
+              "m10": 29595.0,
+              "m20": 29710.0,
+              "m40": 29885.0,
+              "m60": 29525.83,
+              "m120": 30163.75,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T17:30+09:00",
+              "recoveryFailed": false,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 29500.0,
+              "h": 29600.0,
+              "l": 29450.0,
+              "c": 29600.0,
+              "v": 3697.0,
+              "m3": 29550.0,
               "m10": 29600.0,
-              "m20": 29712.5,
-              "m40": 29886.25,
-              "m60": 29526.67,
-              "m120": 30164.17,
-              "complete": false,
+              "m20": 29690.0,
+              "m40": 29891.25,
+              "m60": 29539.17,
+              "m120": 30164.58,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -87505,7 +87745,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -89507,8 +89747,8 @@
               "o": 30300.0,
               "h": 30650.0,
               "l": 29400.0,
-              "c": 29550.0,
-              "v": 315298.0
+              "c": 29600.0,
+              "v": 321442.0
             }
           ],
           "series": [
@@ -90284,13 +90524,13 @@
               "o": 30300.0,
               "h": 30650.0,
               "l": 29400.0,
-              "c": 29550.0,
-              "v": 315298.0,
-              "m5": 30380.0,
-              "m10": 28740.0,
-              "m20": 26870.0,
-              "m60": 34671.67,
-              "m120": 39234.17
+              "c": 29600.0,
+              "v": 321442.0,
+              "m5": 30390.0,
+              "m10": 28745.0,
+              "m20": 26872.5,
+              "m60": 34672.5,
+              "m120": 39234.58
             }
           ],
           "referenceRebounds": []
@@ -90298,11 +90538,11 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 29550.0,
+          "price": 29600.0,
           "previousClose": 30500.0,
-          "change": -3.11,
-          "time": "2026-12-09T19:04:45+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": -2.95,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "registrationDayBars": [
@@ -91179,12 +91419,12 @@
             "o": 30300,
             "h": 30650,
             "l": 29400,
-            "c": 29550,
-            "v": 314673,
-            "m5": 30380.0,
-            "m10": 28740.0,
-            "m20": 26870.0,
-            "m60": 34671.67
+            "c": 29600,
+            "v": 321442,
+            "m5": 30390.0,
+            "m10": 28745.0,
+            "m20": 26872.5,
+            "m60": 34672.5
           }
         ]
       },
@@ -91194,17 +91434,9 @@
         "quotePreviousClose": 30350,
         "quoteChangePct": -1.81,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "ok",
-          "price": 29600,
-          "previousClose": 30350,
-          "openPrice": 30300,
-          "changePct": -2.47,
-          "openChangePct": -2.31,
-          "referenceTime": "2026-12-09T15:00+09:00",
-          "surgeTime": null,
-          "pullbackTime": null
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 143,
@@ -92026,9 +92258,9 @@
         "peakPrice": 32950,
         "peakDate": "2026-12-04",
         "peakReturnPct": 0.0,
-        "finalPrice": 29550,
+        "finalPrice": 29600,
         "finalDate": "2026-12-09",
-        "finalReturnPct": -10.32,
+        "finalReturnPct": -10.17,
         "reached5Pct": false,
         "reached5PctDate": null,
         "reached5PctTradingDays": null,
@@ -93356,9 +93588,9 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
           "barCount": 165,
           "history": [
             {
@@ -98818,7 +99050,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -101615,8 +101847,8 @@
           "price": 5500.0,
           "previousClose": 5470.0,
           "change": 0.55,
-          "time": "2026-12-09T19:04:47+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       },
       "registrationDayBars": [
@@ -102508,17 +102740,9 @@
         "quotePreviousClose": 5470,
         "quoteChangePct": 0.55,
         "sessionRecovery": {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "matched": false,
-          "dataStatus": "ok",
-          "price": 5430,
-          "previousClose": 5470,
-          "openPrice": 5460,
-          "changePct": -0.73,
-          "openChangePct": -0.55,
-          "referenceTime": "2026-12-09T15:00+09:00",
-          "surgeTime": null,
-          "pullbackTime": null
+          "dataStatus": "pending"
         },
         "dataStatus": "ok",
         "barCount": 153,
@@ -103380,10 +103604,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190500",
-          "marketStatus": "OPEN",
-          "barCount": 263,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
+          "barCount": 264,
           "history": [
             {
               "t": "2026-11-24T09:00+09:00",
@@ -105485,9 +105709,17 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 3635.0,
               "h": 3640.0,
-              "l": 3635.0,
+              "l": 3620.0,
+              "c": 3630.0,
+              "v": 82007.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 3630.0,
+              "h": 3640.0,
+              "l": 3625.0,
               "c": 3635.0,
-              "v": 6480.0
+              "v": 88481.0
             }
           ],
           "series": [
@@ -112045,16 +112277,41 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 3635.0,
               "h": 3640.0,
-              "l": 3635.0,
+              "l": 3620.0,
+              "c": 3630.0,
+              "v": 82007.0,
+              "m3": 3635.0,
+              "m10": 3641.5,
+              "m20": 3655.85,
+              "m40": 3711.3,
+              "m60": 3703.53,
+              "m120": 3748.62,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T16:00+09:00",
+              "recoveryFailed": false,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 3630.0,
+              "h": 3640.0,
+              "l": 3625.0,
               "c": 3635.0,
-              "v": 6480.0,
-              "m3": 3636.67,
-              "m10": 3642.0,
-              "m20": 3656.1,
-              "m40": 3711.43,
-              "m60": 3703.62,
-              "m120": 3748.66,
-              "complete": false,
+              "v": 88481.0,
+              "m3": 3635.0,
+              "m10": 3641.0,
+              "m20": 3654.1,
+              "m40": 3710.68,
+              "m60": 3701.7,
+              "m120": 3748.24,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -112076,7 +112333,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -114079,9 +114336,9 @@
               "d": "2026-12-09",
               "o": 3800.0,
               "h": 3815.0,
-              "l": 3630.0,
+              "l": 3620.0,
               "c": 3635.0,
-              "v": 3854885.0
+              "v": 4018893.0
             }
           ],
           "series": [
@@ -114856,9 +115113,9 @@
               "d": "2026-12-09",
               "o": 3800.0,
               "h": 3815.0,
-              "l": 3630.0,
+              "l": 3620.0,
               "c": 3635.0,
-              "v": 3854885.0,
+              "v": 4018893.0,
               "m5": 3781.0,
               "m10": 3610.5,
               "m20": 3465.25,
@@ -115767,7 +116024,7 @@
       "archivedAt": "2026-12-02",
       "archiveReason": "candidate_replaced",
       "verificationStatus": "collecting",
-      "verificationUpdatedAt": "2026-12-09T19:04:06+09:00",
+      "verificationUpdatedAt": "2026-12-10T06:09:40+09:00",
       "verificationErrors": [],
       "referenceVerificationStatus": "collecting",
       "referenceVerificationErrors": []
@@ -115794,10 +116051,10 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
-          "barCount": 367,
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
+          "barCount": 368,
           "history": [
             {
               "t": "2026-11-17T09:00+09:00",
@@ -118731,9 +118988,17 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 24850.0,
               "h": 24850.0,
-              "l": 24850.0,
-              "c": 24850.0,
-              "v": 3.0
+              "l": 24700.0,
+              "c": 24700.0,
+              "v": 174.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 24700.0,
+              "h": 24800.0,
+              "l": 24550.0,
+              "c": 24800.0,
+              "v": 346.0
             }
           ],
           "series": [
@@ -127891,16 +128156,41 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 24850.0,
               "h": 24850.0,
-              "l": 24850.0,
-              "c": 24850.0,
-              "v": 3.0,
-              "m3": 24850.0,
-              "m10": 24895.0,
-              "m20": 24890.0,
-              "m40": 24687.5,
-              "m60": 24632.5,
-              "m120": 25601.67,
-              "complete": false,
+              "l": 24700.0,
+              "c": 24700.0,
+              "v": 174.0,
+              "m3": 24800.0,
+              "m10": 24880.0,
+              "m20": 24882.5,
+              "m40": 24683.75,
+              "m60": 24630.0,
+              "m120": 25600.42,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T14:30+09:00",
+              "recoveryFailed": true,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 24700.0,
+              "h": 24800.0,
+              "l": 24550.0,
+              "c": 24800.0,
+              "v": 346.0,
+              "m3": 24783.33,
+              "m10": 24870.0,
+              "m20": 24897.5,
+              "m40": 24721.25,
+              "m60": 24627.5,
+              "m120": 25579.58,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -127922,7 +128212,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -129924,8 +130214,8 @@
               "o": 25000.0,
               "h": 25200.0,
               "l": 24050.0,
-              "c": 24850.0,
-              "v": 23299.0
+              "c": 24800.0,
+              "v": 23816.0
             }
           ],
           "series": [
@@ -130701,13 +130991,13 @@
               "o": 25000.0,
               "h": 25200.0,
               "l": 24050.0,
-              "c": 24850.0,
-              "v": 23299.0,
-              "m5": 25430.0,
-              "m10": 26110.0,
-              "m20": 24752.5,
-              "m60": 23486.67,
-              "m120": 24819.17
+              "c": 24800.0,
+              "v": 23816.0,
+              "m5": 25420.0,
+              "m10": 26105.0,
+              "m20": 24750.0,
+              "m60": 23485.83,
+              "m120": 24818.75
             }
           ],
           "referenceRebounds": []
@@ -131682,10 +131972,12 @@
       },
       "archivedAt": "2026-12-09",
       "archiveReason": "window_completed",
-      "verificationStatus": "collecting",
-      "verificationUpdatedAt": "2026-12-09T19:04:06+09:00",
+      "verificationStatus": "completed",
+      "verificationUpdatedAt": "2026-12-10T06:09:40+09:00",
       "verificationErrors": [],
-      "verificationEndDate": "2026-12-09"
+      "verificationEndDate": "2026-12-09",
+      "referenceVerificationStatus": "collecting",
+      "referenceVerificationErrors": []
     },
     {
       "id": "381620|2026-11-20",
@@ -1187196,19 +1187488,11 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
           "barCount": 600,
           "history": [
-            {
-              "t": "2026-10-30T12:30+09:00",
-              "o": 5400.0,
-              "h": 5430.0,
-              "l": 5360.0,
-              "c": 5430.0,
-              "v": 837.0
-            },
             {
               "t": "2026-10-30T13:00+09:00",
               "o": 5400.0,
@@ -1191997,37 +1192281,20 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 4795.0,
               "h": 4795.0,
-              "l": 4795.0,
+              "l": 4755.0,
               "c": 4795.0,
-              "v": 1.0
+              "v": 429.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 4800.0,
+              "h": 4830.0,
+              "l": 4795.0,
+              "c": 4830.0,
+              "v": 129.0
             }
           ],
           "series": [
-            {
-              "t": "2026-10-30T12:30+09:00",
-              "o": 5400.0,
-              "h": 5430.0,
-              "l": 5360.0,
-              "c": 5430.0,
-              "v": 837.0,
-              "m3": null,
-              "m10": null,
-              "m20": null,
-              "m40": null,
-              "m60": null,
-              "m120": null,
-              "complete": true,
-              "phase": "before",
-              "recoveryActive": false,
-              "recoveryReached60": false,
-              "recoveryMa10Breakout": false,
-              "recoveryCycle": null,
-              "recoveryFailed": false,
-              "recoveryStrengthened": false,
-              "phaseTarget": null,
-              "referencePullback": false,
-              "referenceQualified": false
-            },
             {
               "t": "2026-10-30T13:00+09:00",
               "o": 5400.0,
@@ -1192060,7 +1192327,7 @@
               "l": 5360.0,
               "c": 5420.0,
               "v": 383.0,
-              "m3": 5430.0,
+              "m3": null,
               "m10": null,
               "m20": null,
               "m40": null,
@@ -1192236,7 +1192503,7 @@
               "c": 5400.0,
               "v": 446.0,
               "m3": 5366.67,
-              "m10": 5386.5,
+              "m10": null,
               "m20": null,
               "m40": null,
               "m60": null,
@@ -1192487,7 +1192754,7 @@
               "v": 464.0,
               "m3": 5350.0,
               "m10": 5389.0,
-              "m20": 5387.75,
+              "m20": null,
               "m40": null,
               "m60": null,
               "m120": null,
@@ -1192988,7 +1193255,7 @@
               "m3": 5103.33,
               "m10": 5226.0,
               "m20": 5269.0,
-              "m40": 5328.38,
+              "m40": null,
               "m60": null,
               "m120": null,
               "complete": true,
@@ -1193489,7 +1193756,7 @@
               "m10": 4873.5,
               "m20": 4916.75,
               "m40": 5092.88,
-              "m60": 5191.17,
+              "m60": null,
               "m120": null,
               "complete": true,
               "phase": "before",
@@ -1194990,7 +1195257,7 @@
               "m20": 4594.0,
               "m40": 4720.0,
               "m60": 4777.58,
-              "m120": 4984.38,
+              "m120": null,
               "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
@@ -1206982,16 +1207249,41 @@
               "t": "2026-12-09T19:00+09:00",
               "o": 4795.0,
               "h": 4795.0,
-              "l": 4795.0,
+              "l": 4755.0,
               "c": 4795.0,
-              "v": 1.0,
+              "v": 429.0,
               "m3": 4791.67,
               "m10": 4820.5,
               "m20": 4847.5,
               "m40": 4865.12,
               "m60": 4860.17,
               "m120": 4826.67,
-              "complete": false,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T16:30+09:00",
+              "recoveryFailed": false,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 4800.0,
+              "h": 4830.0,
+              "l": 4795.0,
+              "c": 4830.0,
+              "v": 129.0,
+              "m3": 4808.33,
+              "m10": 4815.5,
+              "m20": 4843.25,
+              "m40": 4867.12,
+              "m60": 4861.0,
+              "m120": 4826.83,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -1207013,7 +1207305,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -1209014,9 +1209306,9 @@
               "d": "2026-12-09",
               "o": 4900.0,
               "h": 4940.0,
-              "l": 4760.0,
-              "c": 4795.0,
-              "v": 20237.0
+              "l": 4755.0,
+              "c": 4830.0,
+              "v": 20794.0
             }
           ],
           "series": [
@@ -1209791,14 +1210083,14 @@
               "d": "2026-12-09",
               "o": 4900.0,
               "h": 4940.0,
-              "l": 4760.0,
-              "c": 4795.0,
-              "v": 20237.0,
-              "m5": 4848.0,
-              "m10": 4807.0,
-              "m20": 4756.0,
-              "m60": 5554.75,
-              "m120": 5891.79
+              "l": 4755.0,
+              "c": 4830.0,
+              "v": 20794.0,
+              "m5": 4855.0,
+              "m10": 4810.5,
+              "m20": 4757.75,
+              "m60": 5555.33,
+              "m120": 5892.08
             }
           ],
           "referenceRebounds": []
@@ -1209806,11 +1210098,11 @@
         "quote": {
           "source": "naver_quote",
           "dataStatus": "ok",
-          "price": 4795.0,
+          "price": 4830.0,
           "previousClose": 4940.0,
-          "change": -2.94,
-          "time": "2026-12-09T19:04:50+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "change": -2.23,
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       }
     },
@@ -1209825,19 +1210117,11 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
           "barCount": 600,
           "history": [
-            {
-              "t": "2026-11-02T15:30+09:00",
-              "o": 1571.0,
-              "h": 1571.0,
-              "l": 1571.0,
-              "c": 1571.0,
-              "v": 12402.0
-            },
             {
               "t": "2026-11-02T16:00+09:00",
               "o": 1560.0,
@@ -1214625,38 +1214909,21 @@
             {
               "t": "2026-12-09T19:00+09:00",
               "o": 1195.0,
-              "h": 1196.0,
-              "l": 1195.0,
+              "h": 1197.0,
+              "l": 1186.0,
+              "c": 1195.0,
+              "v": 25294.0
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 1195.0,
+              "h": 1197.0,
+              "l": 1187.0,
               "c": 1196.0,
-              "v": 118.0
+              "v": 30741.0
             }
           ],
           "series": [
-            {
-              "t": "2026-11-02T15:30+09:00",
-              "o": 1571.0,
-              "h": 1571.0,
-              "l": 1571.0,
-              "c": 1571.0,
-              "v": 12402.0,
-              "m3": null,
-              "m10": null,
-              "m20": null,
-              "m40": null,
-              "m60": null,
-              "m120": null,
-              "complete": true,
-              "phase": "before",
-              "recoveryActive": false,
-              "recoveryReached60": false,
-              "recoveryMa10Breakout": false,
-              "recoveryCycle": null,
-              "recoveryFailed": false,
-              "recoveryStrengthened": false,
-              "phaseTarget": null,
-              "referencePullback": false,
-              "referenceQualified": false
-            },
             {
               "t": "2026-11-02T16:00+09:00",
               "o": 1560.0,
@@ -1214689,7 +1214956,7 @@
               "l": 1556.0,
               "c": 1556.0,
               "v": 1591.0,
-              "m3": 1560.33,
+              "m3": null,
               "m10": null,
               "m20": null,
               "m40": null,
@@ -1214865,7 +1215132,7 @@
               "c": 1574.0,
               "v": 219768.0,
               "m3": 1568.67,
-              "m10": 1565.3,
+              "m10": null,
               "m20": null,
               "m40": null,
               "m60": null,
@@ -1215116,7 +1215383,7 @@
               "v": 320962.0,
               "m3": 1626.67,
               "m10": 1613.3,
-              "m20": 1589.3,
+              "m20": null,
               "m40": null,
               "m60": null,
               "m120": null,
@@ -1215617,7 +1215884,7 @@
               "m3": 1494.67,
               "m10": 1535.3,
               "m20": 1573.5,
-              "m40": 1581.4,
+              "m40": null,
               "m60": null,
               "m120": null,
               "complete": true,
@@ -1216118,7 +1216385,7 @@
               "m10": 1465.9,
               "m20": 1492.75,
               "m40": 1533.12,
-              "m60": 1551.85,
+              "m60": null,
               "m120": null,
               "complete": true,
               "phase": "before",
@@ -1217619,7 +1217886,7 @@
               "m20": 1400.05,
               "m40": 1368.85,
               "m60": 1377.27,
-              "m120": 1464.56,
+              "m120": null,
               "complete": true,
               "phase": "before",
               "recoveryActive": false,
@@ -1229610,17 +1229877,42 @@
             {
               "t": "2026-12-09T19:00+09:00",
               "o": 1195.0,
-              "h": 1196.0,
-              "l": 1195.0,
+              "h": 1197.0,
+              "l": 1186.0,
+              "c": 1195.0,
+              "v": 25294.0,
+              "m3": 1193.67,
+              "m10": 1190.9,
+              "m20": 1200.2,
+              "m40": 1237.1,
+              "m60": 1219.67,
+              "m120": 1237.14,
+              "complete": true,
+              "phase": "pullback",
+              "recoveryActive": false,
+              "recoveryReached60": false,
+              "recoveryMa10Breakout": false,
+              "recoveryCycle": "2026-12-09T14:00+09:00",
+              "recoveryFailed": false,
+              "recoveryStrengthened": false,
+              "phaseTarget": 40,
+              "referencePullback": false,
+              "referenceQualified": false
+            },
+            {
+              "t": "2026-12-09T19:30+09:00",
+              "o": 1195.0,
+              "h": 1197.0,
+              "l": 1187.0,
               "c": 1196.0,
-              "v": 118.0,
-              "m3": 1194.0,
-              "m10": 1191.0,
-              "m20": 1200.25,
-              "m40": 1237.12,
-              "m60": 1219.68,
-              "m120": 1237.15,
-              "complete": false,
+              "v": 30741.0,
+              "m3": 1195.33,
+              "m10": 1191.3,
+              "m20": 1199.95,
+              "m40": 1235.05,
+              "m60": 1219.93,
+              "m120": 1236.86,
+              "complete": true,
               "phase": "pullback",
               "recoveryActive": false,
               "recoveryReached60": false,
@@ -1229642,7 +1229934,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -1231645,7 +1231937,7 @@
               "h": 1268.0,
               "l": 1173.0,
               "c": 1196.0,
-              "v": 1202775.0
+              "v": 1258692.0
             }
           ],
           "series": [
@@ -1232422,7 +1232714,7 @@
               "h": 1268.0,
               "l": 1173.0,
               "c": 1196.0,
-              "v": 1202775.0,
+              "v": 1258692.0,
               "m5": 1235.2,
               "m10": 1224.8,
               "m20": 1247.35,
@@ -1232438,8 +1232730,8 @@
           "price": 1196.0,
           "previousClose": 1280.0,
           "change": -6.56,
-          "time": "2026-12-09T19:04:53+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       }
     },
@@ -1232454,9 +1232746,9 @@
           "timeframe": "minute30",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
-          "sourceAsOf": "20261209190400",
-          "marketStatus": "OPEN",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
+          "sourceAsOf": "20261210061000",
+          "marketStatus": "CLOSE",
           "barCount": 600,
           "history": [
             {
@@ -1252271,7 +1252563,7 @@
           "timeframe": "day",
           "session": "regular_and_aftermarket",
           "dataStatus": "ok",
-          "fetchedAt": "2026-12-09T19:04:06+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00",
           "sourceAsOf": null,
           "marketStatus": null,
           "barCount": 250,
@@ -1255067,8 +1255359,8 @@
           "price": 1180.0,
           "previousClose": 1260.0,
           "change": -6.35,
-          "time": "2026-12-09T19:04:55+09:00",
-          "fetchedAt": "2026-12-09T19:04:06+09:00"
+          "time": "2026-12-09T20:00:00+09:00",
+          "fetchedAt": "2026-12-10T06:09:40+09:00"
         }
       }
     }
@@ -1257279,27 +1257571,27 @@
       "sent": {}
     },
     "030520|2026-12-03T18:26:01+09:00|daesung-decline-ma40-recovery|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "462980|2026-12-03T18:26:01+09:00|daesung-decline-ma40-recovery|3": {
-      "baseline": "2026-12-09T17:00+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "336260|2026-12-03T18:26:01+09:00|daesung-decline-ma40-recovery|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "030520|2026-12-03T18:26:01+09:00|daehan-recovery-pattern|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "462980|2026-12-03T18:26:01+09:00|daehan-recovery-pattern|3": {
-      "baseline": "2026-12-09T17:00+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "336260|2026-12-03T18:26:01+09:00|daehan-recovery-pattern|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "030520|2026-12-03T18:26:01+09:00|rising-cluster-ma3-recovery|5": {
@@ -1257339,11 +1257631,11 @@
       "sent": {}
     },
     "206640|2026-12-07T13:27:34+09:00|daesung-decline-ma40-recovery|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "206640|2026-12-07T13:27:34+09:00|daehan-recovery-pattern|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "206640|2026-12-07T13:27:34+09:00|rising-cluster-ma3-recovery|5": {
@@ -1257359,11 +1257651,11 @@
       "sent": {}
     },
     "083470|2026-12-08T17:28:03+09:00|daesung-decline-ma40-recovery|3": {
-      "baseline": "2026-12-09T17:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "083470|2026-12-08T17:28:03+09:00|daehan-recovery-pattern|3": {
-      "baseline": "2026-12-09T17:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "083470|2026-12-08T17:28:03+09:00|rising-cluster-ma3-recovery|5": {
@@ -1257379,27 +1257671,27 @@
       "sent": {}
     },
     "131370|2026-12-09T16:49:48+09:00|daesung-decline-ma40-recovery|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "131090|2026-12-09T16:49:48+09:00|daesung-decline-ma40-recovery|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "094840|2026-12-09T16:49:47+09:00|daesung-decline-ma40-recovery|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "131370|2026-12-09T16:49:48+09:00|daehan-recovery-pattern|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "131090|2026-12-09T16:49:48+09:00|daehan-recovery-pattern|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "094840|2026-12-09T16:49:47+09:00|daehan-recovery-pattern|3": {
-      "baseline": "2026-12-09T18:30+09:00",
+      "baseline": "2026-12-09T19:30+09:00",
       "sent": {}
     },
     "131370|2026-12-09T16:49:48+09:00|rising-cluster-ma3-recovery|5": {
@@ -1257954,80 +1258246,80 @@
       "recoveryBaseline": "2026-12-02T15:30+09:00"
     },
     "030520|2026-12-03T18:26:01+09:00": {
-      "last": "2026-12-09T18:30+09:00",
+      "last": "2026-12-09T19:30+09:00",
       "purple": false,
       "compact": false,
-      "spread": 5.567290275623837,
+      "spread": 4.845418178928118,
       "convergenceBreakout": false,
       "recoveryMa10Breakout": false,
       "recoveryRuleVersion": 1,
       "recoveryBaseline": "2026-12-03T19:30+09:00"
     },
     "462980|2026-12-03T18:26:01+09:00": {
-      "last": "2026-12-09T17:00+09:00",
+      "last": "2026-12-09T19:30+09:00",
       "purple": false,
       "compact": false,
-      "spread": 1.4119060731988098,
+      "spread": 1.3385596930903576,
       "convergenceBreakout": false,
       "recoveryMa10Breakout": false,
       "recoveryRuleVersion": 1,
       "recoveryBaseline": "2026-12-03T19:30+09:00"
     },
     "336260|2026-12-03T18:26:01+09:00": {
-      "last": "2026-12-09T18:30+09:00",
+      "last": "2026-12-09T19:30+09:00",
       "purple": false,
       "compact": false,
-      "spread": 1.1972551875241377,
+      "spread": 1.1919089128096694,
       "convergenceBreakout": false,
       "recoveryMa10Breakout": false,
       "recoveryRuleVersion": 1,
       "recoveryBaseline": "2026-12-03T19:30+09:00"
     },
     "206640|2026-12-07T13:27:34+09:00": {
-      "last": "2026-12-09T18:30+09:00",
+      "last": "2026-12-09T19:30+09:00",
       "purple": false,
       "compact": false,
-      "spread": 1.0080768204271617,
+      "spread": 0.9072183340569584,
       "convergenceBreakout": false,
       "recoveryMa10Breakout": false,
       "recoveryRuleVersion": 1,
       "recoveryBaseline": "2026-12-07T15:00+09:00"
     },
     "083470|2026-12-08T17:28:03+09:00": {
-      "last": "2026-12-09T17:30+09:00",
+      "last": "2026-12-09T19:30+09:00",
       "purple": false,
       "compact": false,
-      "spread": 4.317399820020129,
+      "spread": 3.573313628206476,
       "convergenceBreakout": false,
       "recoveryMa10Breakout": false,
       "recoveryRuleVersion": 1,
       "recoveryBaseline": "2026-12-08T18:30+09:00"
     },
     "131370|2026-12-09T16:49:48+09:00": {
-      "last": "2026-12-09T18:30+09:00",
+      "last": "2026-12-09T19:30+09:00",
       "purple": false,
       "compact": false,
-      "spread": 6.134365611579229,
+      "spread": 5.733580078568878,
       "convergenceBreakout": false,
       "recoveryMa10Breakout": false,
       "recoveryRuleVersion": 1,
       "recoveryBaseline": "2026-12-09T18:30+09:00"
     },
     "131090|2026-12-09T16:49:48+09:00": {
-      "last": "2026-12-09T18:30+09:00",
+      "last": "2026-12-09T19:30+09:00",
       "purple": false,
       "compact": false,
-      "spread": 3.739028968596214,
+      "spread": 3.573545206853801,
       "convergenceBreakout": false,
       "recoveryMa10Breakout": false,
       "recoveryRuleVersion": 1,
       "recoveryBaseline": "2026-12-09T18:30+09:00"
     },
     "094840|2026-12-09T16:49:47+09:00": {
-      "last": "2026-12-09T18:30+09:00",
+      "last": "2026-12-09T19:30+09:00",
       "purple": false,
       "compact": false,
-      "spread": 9.084805534951812,
+      "spread": 8.72289906971313,
       "convergenceBreakout": false,
       "recoveryMa10Breakout": false,
       "recoveryRuleVersion": 1,
@@ -1471841,14 +1472133,14 @@
     "basis": "화면 등록시점 가격 기준, 등록 이후부터 종료일까지 +5% (실제 매매수익 아님)"
   },
   "displayChartSummary": {
-    "updatedAt": "2026-12-09T19:04:06+09:00",
+    "updatedAt": "2026-12-10T06:09:40+09:00",
     "candidateCount": 9,
     "holdingCount": 3,
     "errors": 0
   },
   "imageSearch": {
     "version": 1,
-    "updatedAt": "2026-12-09T19:04:06+09:00",
+    "updatedAt": "2026-12-10T06:09:40+09:00",
     "status": "ok",
     "scope": "active_ak_ag_ah_first_rise",
     "rules": [
@@ -1471990,35 +1472282,36 @@
     ],
     "matches": [
       {
-        "id": "rising-cluster-ma3-recovery|2026-12-09T15:30+09:00|primary",
+        "id": "rising-cluster-ma3-recovery|2026-12-09T19:30+09:00|primary",
         "ruleId": "rising-cluster-ma3-recovery",
         "ruleVersion": 5,
         "stage": "primary",
         "signalType": "ma3Rise",
-        "stageLabel": "4선 밀집 · MA3 1봉 상승 · 1차",
+        "stageLabel": "5선 밀집 · MA3 1봉 상승 · 1차",
         "riseCount": 1,
-        "time": "2026-12-09T15:30+09:00",
-        "completedAt": "2026-12-09T16:00+09:00",
-        "setupTime": "2026-12-09T15:30+09:00",
-        "episodeTime": "2026-12-09T15:30+09:00",
+        "time": "2026-12-09T19:30+09:00",
+        "completedAt": "2026-12-09T20:00+09:00",
+        "setupTime": "2026-12-09T19:30+09:00",
+        "episodeTime": "2026-12-09T19:30+09:00",
         "price": 11100.0,
         "clusterLines": [
           3,
           10,
           20,
-          40
+          40,
+          60
         ],
-        "clusterSpreadPercent": 0.9444911499397884,
-        "currentSpreadPercent": 0.9444911499397884,
-        "flatSpreadPercent": 0.07247689798876608,
+        "clusterSpreadPercent": 0.9072183340569605,
+        "currentSpreadPercent": 0.9072183340569605,
+        "flatSpreadPercent": 0.027111291853056795,
         "fastRecovery": false,
         "recoveryTime": null,
         "recoveryBars": null,
-        "m3": 11106.67,
-        "m10": 11073.0,
-        "m20": 11046.0,
-        "m40": 11002.75,
-        "m60": 10924.67,
+        "m3": 11063.33,
+        "m10": 11086.0,
+        "m20": 11068.5,
+        "m40": 11039.75,
+        "m60": 10986.33,
         "notificationEnabled": false,
         "requireDailyMa3BelowMa120": true,
         "dailyMa3Ma120": {
@@ -1472227,6 +1472520,56 @@
       }
     ],
     "events": [
+      {
+        "id": "rising-cluster-ma3-recovery|2026-12-09T19:30+09:00|primary",
+        "ruleId": "rising-cluster-ma3-recovery",
+        "ruleVersion": 5,
+        "stage": "primary",
+        "signalType": "ma3Rise",
+        "stageLabel": "5선 밀집 · MA3 1봉 상승 · 1차",
+        "riseCount": 1,
+        "time": "2026-12-09T19:30+09:00",
+        "completedAt": "2026-12-09T20:00+09:00",
+        "setupTime": "2026-12-09T19:30+09:00",
+        "episodeTime": "2026-12-09T19:30+09:00",
+        "price": 11100.0,
+        "clusterLines": [
+          3,
+          10,
+          20,
+          40,
+          60
+        ],
+        "clusterSpreadPercent": 0.9072183340569605,
+        "currentSpreadPercent": 0.9072183340569605,
+        "flatSpreadPercent": 0.027111291853056795,
+        "fastRecovery": false,
+        "recoveryTime": null,
+        "recoveryBars": null,
+        "m3": 11063.33,
+        "m10": 11086.0,
+        "m20": 11068.5,
+        "m40": 11039.75,
+        "m60": 10986.33,
+        "notificationEnabled": false,
+        "requireDailyMa3BelowMa120": true,
+        "dailyMa3Ma120": {
+          "day": "2026-12-09",
+          "ma3": 11060.0,
+          "ma120": 10023.5,
+          "currentPrice": 11100.0,
+          "priceBasis": "completed_30m_close",
+          "priorTradingDays": 119
+        },
+        "code": "206640",
+        "name": "바디텍메드",
+        "ruleName": "밀집후 MA3 상승",
+        "sourceImageIds": [
+          "cbb69b19-36de-4691-8262-46021e249c44"
+        ],
+        "changePct": 0.0,
+        "previousClose": 11100.0
+      },
       {
         "id": "rising-cluster-ma3-recovery|2026-12-09T15:30+09:00|primary",
         "ruleId": "rising-cluster-ma3-recovery",
